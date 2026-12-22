@@ -1,4 +1,5 @@
 # PagShield AI — Prevenção a Fraudes em PIX e Cartão
+🔗 **Aplicação online:** https://pagshield-ai.streamlit.app
 
 Protótipo interativo de análise de risco para transações de **PIX**, **Cartão de Crédito** e **Cartão de Débito** que separa a decisão numérica (Machine Learning com `scikit-learn`) da camada de explicabilidade em linguagem natural (API do Google Gemini via `google-genai`), publicado em interface web com `Streamlit`.
 
