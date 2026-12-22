@@ -19,7 +19,8 @@ def treinar_modelo():
 modelo, df = treinar_modelo()
 
 st.sidebar.header("Simular Nova Transação")
-api_key = st.sidebar.text_input("Sua Gemini API Key:", type="password")
+chave_padrao = st.secrets.get("GEMINI_API_KEY", "")
+api_key = st.sidebar.text_input("Sua Gemini API Key:", value=chave_padrao, type="password")
 valor = st.sidebar.number_input("Valor da Transação (R$)", min_value=1.0, value=2500.0)
 hora = st.sidebar.slider("Hora do Dia (0h - 23h)", 0, 23, 2)
 distancia = st.sidebar.number_input("Distância do local habitual (km)", min_value=0.0, value=120.0)
